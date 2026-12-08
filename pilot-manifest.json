@@ -1,6 +1,6 @@
 {
- "version": "0.5.52",
- "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.52-update.zip",
- "sha256": "cedafaa6ca9382704618810cc3d6a2e8d3cbecddcdc7afc60d75d876ba6b97cc",
- "notes": "0.5.52: продажные цены в инвентаризации МоегоСклада"
+ "version": "0.5.53",
+ "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.53-update.zip",
+ "sha256": "06673cec4b5f7a7bb92f9a057e3f95cd1ef67b97664b2ff86f4d3d319c12ee37",
+ "notes": "0.5.53: упрощение экрана пересчёта и статуса в списке"
 }
