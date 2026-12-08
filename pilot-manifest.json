@@ -1,6 +1,6 @@
 {
- "version": "0.5.48",
- "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.48-update.zip",
- "sha256": "83bab68ce5cf2bd0174a6cbd18ccebe676f2290322d3c98ec13163aaa38e404d",
- "notes": "0.5.48: пересчёт с удалённой в МоемСкладе карточкой больше не останавливает очередь магазина"
+ "version": "0.5.49",
+ "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.49-update.zip",
+ "sha256": "ce3b9ac0b4bb03c6a9d8acd8ead2d6488ce291c6fd611449509b93bc3b964a3d",
+ "notes": "0.5.49: пересчёт без ложных конфликтов и ошибок закрытия, отключение автозапуска в значке у часов"
 }
