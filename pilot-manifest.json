@@ -1,6 +1,6 @@
 {
- "version": "0.5.50",
- "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.50-update.zip",
- "sha256": "34eac50d1d705cd2eb4e4bd98eb1cf4d098289a16cbd04499c62b9cfe1086cf2",
- "notes": "0.5.50: перенос пересчёта через флешку в значке у часов с защитой от дублей"
+ "version": "0.5.51",
+ "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.51-update.zip",
+ "sha256": "69816fed468e6f33fd40b5b8397862a730473c4b0db53b1c12c13405a60c4d0c",
+ "notes": "0.5.51: пересчёт одним документом и исправление ошибок"
 }
