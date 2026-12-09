@@ -1,6 +1,6 @@
 {
- "version": "0.5.54",
- "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.54-update.zip",
- "sha256": "c516089f1e9afa3e2db78adf39b31f56fbbf40b9ad069dcc153560c09054b2ce",
- "notes": "0.5.54: статус «Ожидает передачи» и отступ в окне пересчёта"
+ "version": "0.5.55",
+ "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.55-update.zip",
+ "sha256": "aab64fcd83e71d477008272cce5b6176628fb32465dd3d5cafdb4474bd75abb3",
+ "notes": "0.5.55: исправления по итогам аудита — флешка, пересчёт, приход, денежные поля и автооткат значка"
 }
