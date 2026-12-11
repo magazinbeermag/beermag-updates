@@ -1,6 +1,6 @@
 {
- "version": "0.5.55",
- "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.55-update.zip",
- "sha256": "aab64fcd83e71d477008272cce5b6176628fb32465dd3d5cafdb4474bd75abb3",
- "notes": "0.5.55: исправления по итогам аудита — флешка, пересчёт, приход, денежные поля и автооткат значка"
+ "version": "0.5.56",
+ "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.56-update.zip",
+ "sha256": "2e1dc26c4d9d86071faf35c892a7a022fc8b011352ad12cb4e3ac9a7b98496c9",
+ "notes": "0.5.56: исправления по итогам двойного аудита (очередь, флешка, пересчёт, приход/списание, касса, автообновление, Windows 7) и новая стеклянная иконка БирМаг"
 }
