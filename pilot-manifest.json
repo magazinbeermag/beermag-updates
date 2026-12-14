@@ -1,6 +1,6 @@
 {
- "version": "0.5.58",
- "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.58-update.zip",
- "sha256": "bbf1cc656ab9c0d9991a7ced0a84a98db8465457a2f171a1ee30bfa9279a92e3",
- "notes": "Аудит надёжности (смены, возвраты, защита от дублей и многооконной работы, точный штрихкод, сверка МоегоСклада и флешки) и ускорение кассы."
+ "version": "0.5.59",
+ "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.59-update.zip",
+ "sha256": "e67ddb896aa42bf1768719215cfd719d4629071c8385b77dc8e45563457ec947",
+ "notes": "В карточке смены, закрытии своей смены и отчёте по сменам добавлена строка «Итого выручка» (за вычетом возвратов) с подсказкой «?»."
 }
