@@ -1,6 +1,6 @@
 {
- "version": "0.5.48",
- "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.48-update.zip",
- "sha256": "83bab68ce5cf2bd0174a6cbd18ccebe676f2290322d3c98ec13163aaa38e404d",
- "notes": "0.5.48: пересчёт с удалённой в МоемСкладе карточкой больше не останавливает очередь магазина"
+ "version": "0.5.59",
+ "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.59-update.zip",
+ "sha256": "e67ddb896aa42bf1768719215cfd719d4629071c8385b77dc8e45563457ec947",
+ "notes": "В карточке смены, закрытии своей смены и отчёте по сменам добавлена строка «Итого выручка» (за вычетом возвратов) с подсказкой «?»."
 }
