@@ -1,6 +1,6 @@
 {
- "version": "0.5.59",
- "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.59-update.zip",
- "sha256": "e67ddb896aa42bf1768719215cfd719d4629071c8385b77dc8e45563457ec947",
- "notes": "В карточке смены, закрытии своей смены и отчёте по сменам добавлена строка «Итого выручка» (за вычетом возвратов) с подсказкой «?»."
+ "version": "0.5.60",
+ "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.60-update.zip",
+ "sha256": "ba9b9f6454149f5d06d37cb1e4e952a2dda5b82734bbf2c1fa16e7b6f3a4b9b5",
+ "notes": "0.5.60: подсветка и точное название архивных/отсутствующих товаров в черновике прихода и списания"
 }
