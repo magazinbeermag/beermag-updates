@@ -1,6 +1,6 @@
 {
- "version": "0.5.60",
- "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.60-update.zip",
- "sha256": "ba9b9f6454149f5d06d37cb1e4e952a2dda5b82734bbf2c1fa16e7b6f3a4b9b5",
- "notes": "0.5.60: подсветка и точное название архивных/отсутствующих товаров в черновике прихода и списания"
+ "version": "0.5.61",
+ "url": "https://raw.githubusercontent.com/magazinbeermag/beermag-updates/main/BeerMag-0.5.61-update.zip",
+ "sha256": "637cf2c86704a36109caa154c27ff9ae97db6802e8bc4702f98448e3fefd6fce",
+ "notes": "0.5.61: сверка объединённых МоимСкладом позиций в продажах и возвратах (исправлена остановка очереди)"
 }
